@@ -1,0 +1,11 @@
+{
+  "version": "0.1.0",
+  "notes": "MacFlowMD v0.1.0 首个正式版本发布：支持多标签预览/编辑/源码三态视图、本地图片加载与 ./assets/ 自动落盘、双击大图预览与 ⌘C 复制图片、以及应用内在线自动更新。",
+  "pub_date": "2026-12-02T11:32:41.669Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRR0lvK0xVSHc2K05jYzhMM1lMcE4vNW1WOVo5cVovU0VDSVNNcXJxZFYzY3o5OEFKeUhFMDRZRTlLUGtvOFRxbWJ2R28yRmtXTEFDN2VzNlNOc0NMZWM5UDZaSjlORFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjExMTI5CWZpbGU6TWFjRmxvd01ELmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMApmT1YrcmkraVIvazNQSEEwUW4vMldEUU1QZEdINlNuY1FDODg3WXNXUWxTZCtBZ3V0Q1lmR0lvU1ZRd3o1UzV5R25GOVBwWXNIZnNtK1BxRTk4aGlBZz09Cg==",
+      "url": "https://github.com/ChenYueC/MacFlowMD/releases/download/v0.1.0/MacFlowMD.app.tar.gz"
+    }
+  }
+}
